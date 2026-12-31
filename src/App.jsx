@@ -23,29 +23,22 @@ import "./App.css";
 function App() {
   return (
     <BrowserRouter>
-
       <Navbar />
+
+      {/* CampusConnect deployment test */}
 
       <Routes>
         <Route path="/" element={<Home />} />
-
         <Route path="/jobs" element={<Jobs />} />
-
         <Route path="/companies" element={<Companies />} />
-
         <Route path="/internships" element={<Internships />} />
-
         <Route path="/login" element={<Login />} />
-
         <Route path="/signup" element={<Signup />} />
-
         <Route path="/dashboard" element={<Dashboard />} />
-
         <Route path="/contact" element={<Contact />} />
       </Routes>
 
       <Footer />
-
     </BrowserRouter>
   );
 }
